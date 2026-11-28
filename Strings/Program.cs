@@ -13,7 +13,12 @@
 // bool isPalindromeBruteForce = ipbf.IsPalindrome(palindromeTest);
 // Console.WriteLine(isPalindromeBruteForce);
 
-LengthOfLastWord lolw = new LengthOfLastWord();
-string lastWordTest = "Hello World";
-int lastWordLength = lolw.LengthOfLastWordInString(lastWordTest);
-Console.WriteLine(lastWordLength);
+// LengthOfLastWord lolw = new LengthOfLastWord();
+// string lastWordTest = "Hello World";
+// int lastWordLength = lolw.LengthOfLastWordInString(lastWordTest);
+// Console.WriteLine(lastWordLength);
+
+LongestCommonPrefixString lcps = new LongestCommonPrefixString();
+string[] prefixTest = { "flower", "flow", "flight" };
+string commonPrefix = lcps.LongestCommonPrefix(prefixTest);
+Console.WriteLine(commonPrefix);
