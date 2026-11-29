@@ -7,4 +7,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="SortingTechniques\**" />
+    <EmbeddedResource Remove="SortingTechniques\**" />
+    <None Remove="SortingTechniques\**" />
+  </ItemGroup>
+
 </Project>
