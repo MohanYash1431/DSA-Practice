@@ -94,7 +94,12 @@
 // int[] twoSumResult = tp.TwoSum(nums8, target);
 // Console.WriteLine($"[{string.Join(", ", twoSumResult)}]");
 
-ContainerWithMostWater cwm = new ContainerWithMostWater();
-int[] height = { 1, 8, 6, 2, 5, 4, 8, 3, 7 };
-int maxArea = cwm.MaxArea(height);
-Console.WriteLine(maxArea);
+// ContainerWithMostWater cwm = new ContainerWithMostWater();
+// int[] height = { 1, 8, 6, 2, 5, 4, 8, 3, 7 };
+// int maxArea = cwm.MaxArea(height);
+// Console.WriteLine(maxArea);
+
+ReverseArrayTwoPointer ratp = new ReverseArrayTwoPointer();      
+int[] nums9 = { 1, 2, 3, 4, 5 };
+ratp.ReverseArray(nums9);
+Console.WriteLine($"[{string.Join(", ", nums9)}]");
