@@ -88,8 +88,13 @@
 // int[] productResultOptimised = peo.ProductExceptSelf(nums7);
 // Console.WriteLine($"[{string.Join(", ", productResultOptimised)}]");    
 
-TwoPointer tp = new TwoPointer();
-int[] nums8 = { 2, 7, 11, 15 };
-int target = 9;
-int[] twoSumResult = tp.TwoSum(nums8, target);
-Console.WriteLine($"[{string.Join(", ", twoSumResult)}]");
+// TwoPointer tp = new TwoPointer();
+// int[] nums8 = { 2, 7, 11, 15 };
+// int target = 9;
+// int[] twoSumResult = tp.TwoSum(nums8, target);
+// Console.WriteLine($"[{string.Join(", ", twoSumResult)}]");
+
+ContainerWithMostWater cwm = new ContainerWithMostWater();
+int[] height = { 1, 8, 6, 2, 5, 4, 8, 3, 7 };
+int maxArea = cwm.MaxArea(height);
+Console.WriteLine(maxArea);
