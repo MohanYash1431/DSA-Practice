@@ -66,10 +66,10 @@
 // Console.WriteLine(newLength);
 // Console.WriteLine($"[{string.Join(", ", nums6[..newLength])}]");    
 
-MaximumSumOfSubArrayBruteForce obj = new MaximumSumOfSubArrayBruteForce();
-int[] nums = new int[] { -2, 1, -3, 4, -1, 2, 1, -5, 4 };
-int maxSubArray = obj.MaxSubArray(nums);
-Console.WriteLine(maxSubArray);
+// MaximumSumOfSubArrayBruteForce obj = new MaximumSumOfSubArrayBruteForce();
+// int[] nums = new int[] { -2, 1, -3, 4, -1, 2, 1, -5, 4 };
+// int maxSubArray = obj.MaxSubArray(nums);
+// Console.WriteLine(maxSubArray);
 
 
 // MaxSubArrayOptimalUsingKadensAlgo kadens = new MaxSubArrayOptimalUsingKadensAlgo();
@@ -83,7 +83,13 @@ Console.WriteLine(maxSubArray);
 // int[] productResult = pe.ProductExceptSelf(nums7);
 // Console.WriteLine($"[{string.Join(", ", productResult)}]");     
 
-ProductExceptSelfOptimised peo = new ProductExceptSelfOptimised();
-int[] nums7 = { 1, 2, 3, 4 };
-int[] productResultOptimised = peo.ProductExceptSelf(nums7);
-Console.WriteLine($"[{string.Join(", ", productResultOptimised)}]");    
+// ProductExceptSelfOptimised peo = new ProductExceptSelfOptimised();
+// int[] nums7 = { 1, 2, 3, 4 };
+// int[] productResultOptimised = peo.ProductExceptSelf(nums7);
+// Console.WriteLine($"[{string.Join(", ", productResultOptimised)}]");    
+
+TwoPointer tp = new TwoPointer();
+int[] nums8 = { 2, 7, 11, 15 };
+int target = 9;
+int[] twoSumResult = tp.TwoSum(nums8, target);
+Console.WriteLine($"[{string.Join(", ", twoSumResult)}]");
