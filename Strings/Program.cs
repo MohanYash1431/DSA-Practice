@@ -23,13 +23,9 @@ string[] prefixTest = { "flower", "flow", "flight" };
 string commonPrefix = lcps.LongestCommonPrefix(prefixTest);
 Console.WriteLine(commonPrefix);
     
-BasicBinarySearch bbs = new BasicBinarySearch();
-int[] searchTest = { 1, 2, 3, 4, 5 };
-int target = 3;
-int searchResult = bbs.BinarySearch(searchTest, target);
-Console.WriteLine(searchResult);
+ReverseStringTwoPointerApproach rstp = new ReverseStringTwoPointerApproach();
+char[] reverseTest = { 'h', 'e', 'l', 'l', 'o' };
+rstp.ReverseString(reverseTest);
+Console.WriteLine($"[{string.Join(", ", reverseTest)}]");
 
 // Test case where the target is not in the array
-target = 6;
-searchResult = bbs.BinarySearch(searchTest, target);
-Console.WriteLine(searchResult);
