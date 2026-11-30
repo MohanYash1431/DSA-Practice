@@ -99,7 +99,12 @@
 // int maxArea = cwm.MaxArea(height);
 // Console.WriteLine(maxArea);
 
-ReverseArrayTwoPointer ratp = new ReverseArrayTwoPointer();      
-int[] nums9 = { 1, 2, 3, 4, 5 };
-ratp.ReverseArray(nums9);
-Console.WriteLine($"[{string.Join(", ", nums9)}]");
+// ReverseArrayTwoPointer ratp = new ReverseArrayTwoPointer();      
+// int[] nums9 = { 1, 2, 3, 4, 5 };
+// ratp.ReverseArray(nums9);
+// Console.WriteLine($"[{string.Join(", ", nums9)}]");
+
+TrappingRainWaterBruteForce trw = new TrappingRainWaterBruteForce();
+int[] height2 = { 0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1 };
+int trappedWater = trw.Trap(height2);
+Console.WriteLine(trappedWater); 
