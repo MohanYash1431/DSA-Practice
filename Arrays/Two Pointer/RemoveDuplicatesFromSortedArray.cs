@@ -8,6 +8,7 @@ public class RemoveDuplicatesFromSortedArray {
             if(nums[right] != nums[right -1])
             {
                 nums[left] = nums[right];
+                
                 left++;
             }
         }
