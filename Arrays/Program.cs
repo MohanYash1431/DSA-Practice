@@ -109,8 +109,14 @@
 // int trappedWater = trw.Trap(height2);
 // Console.WriteLine(trappedWater); 
 
-ShopInCandyStore scs = new ShopInCandyStore();
-int[] prices = { 1, 2, 3, 4, 5 };
-int k = 2;
-List<int> candyResult = scs.MaxCandies(prices, k);
-Console.WriteLine($"[{string.Join(", ", candyResult)}]");
+// ShopInCandyStore scs = new ShopInCandyStore();
+// int[] prices = { 1, 2, 3, 4, 5 };
+// int k = 2;
+// List<int> candyResult = scs.MaxCandies(prices, k);
+// Console.WriteLine($"[{string.Join(", ", candyResult)}]");
+
+MaxSumSubArrayOfSizeKBruteForce ms = new MaxSumSubArrayOfSizeKBruteForce(); 
+int[] nums10 = { 1, 2, 3, 4, 5 };
+int k2 = 3;
+int maxSumSubArray = ms.MaxSumSubArray(nums10, k2);
+Console.WriteLine(maxSumSubArray);
