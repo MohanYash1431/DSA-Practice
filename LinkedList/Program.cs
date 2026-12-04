@@ -21,8 +21,26 @@ public class Program
         // Console.WriteLine(hasCycle); // Output should be false
 
         //Detect cycle in linked list using optimal solution
-        DetectCycleInLinkedListOptimal optimalCycleDetector = new DetectCycleInLinkedListOptimal();
-        bool hasCycleOptimal = optimalCycleDetector.HasCycle(head);
-        Console.WriteLine(hasCycleOptimal); // Output should be false
+        // DetectCycleInLinkedListOptimal optimalCycleDetector = new DetectCycleInLinkedListOptimal();
+        // bool hasCycleOptimal = optimalCycleDetector.HasCycle(head);
+        // Console.WriteLine(hasCycleOptimal); // Output should be false
+
+        // Add two numbers represented by linked lists
+        ListNode l1 = new ListNode(2);
+        l1.next = new ListNode(4);
+        l1.next.next = new ListNode(3);
+
+        ListNode l2 = new ListNode(5);
+        l2.next = new ListNode(6);
+        l2.next.next = new ListNode(4);
+
+        AddTwoNumbersLisnkedList adder = new AddTwoNumbersLisnkedList();
+        ListNode result = adder.AddTwoNumbers(l1, l2);
+        while(result != null)
+        {
+            Console.Write(result.val + " ");
+            result = result.next;
+        }
+        // Output should be 7 0 8
     }
 }
