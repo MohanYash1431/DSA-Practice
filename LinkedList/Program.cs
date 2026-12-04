@@ -26,21 +26,31 @@ public class Program
         // Console.WriteLine(hasCycleOptimal); // Output should be false
 
         // Add two numbers represented by linked lists
-        ListNode l1 = new ListNode(2);
-        l1.next = new ListNode(4);
-        l1.next.next = new ListNode(3);
+        // ListNode l1 = new ListNode(2);
+        // l1.next = new ListNode(4);
+        // l1.next.next = new ListNode(3);
 
-        ListNode l2 = new ListNode(5);
-        l2.next = new ListNode(6);
-        l2.next.next = new ListNode(4);
+        // ListNode l2 = new ListNode(5);
+        // l2.next = new ListNode(6);
+        // l2.next.next = new ListNode(4);
 
-        AddTwoNumbersLisnkedList adder = new AddTwoNumbersLisnkedList();
-        ListNode result = adder.AddTwoNumbers(l1, l2);
-        while(result != null)
-        {
-            Console.Write(result.val + " ");
-            result = result.next;
-        }
+        // AddTwoNumbersLisnkedList adder = new AddTwoNumbersLisnkedList();
+        // ListNode result = adder.AddTwoNumbers(l1, l2);
+        // while(result != null)
+        // {
+        //     Console.Write(result.val + " ");
+        //     result = result.next;
+        // }
         // Output should be 7 0 8
+
+        // Get intersection node of two linked lists
+        ListNode headA = new ListNode(1);
+        headA.next = new ListNode(2);
+        ListNode headB = new ListNode(3);
+        headB.next = headA.next; // Intersection at node with value 2
+
+        GetIntersectionNodeBruteForce intersectionFinder = new GetIntersectionNodeBruteForce();
+        ListNode intersection = intersectionFinder.GetIntersectionNode(headA, headB);
+        Console.WriteLine(intersection.val); // Output should be 2
     }
 }
