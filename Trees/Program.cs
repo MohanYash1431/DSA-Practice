@@ -42,11 +42,25 @@ class Program
         //     Console.WriteLine(value);
         // }
 
-        var postOrderTraversal = new PostOrderTraversal();
-        var postOrderTree = new PostOrderTraversal.TreeNode(1,
-            new PostOrderTraversal.TreeNode(2),
-            new PostOrderTraversal.TreeNode(3)
+        // var postOrderTraversal = new PostOrderTraversal();
+        // var postOrderTree = new PostOrderTraversal.TreeNode(1,
+        //     new PostOrderTraversal.TreeNode(2),
+        //     new PostOrderTraversal.TreeNode(3)
+        // );
+        // postOrderTraversal.PostOrder(postOrderTree);    
+
+        var levelOrderTraversal = new BinaryTreeLevelOrderTraversal();
+        var levelOrderTree = new BinaryTreeLevelOrderTraversal.TreeNode(1,
+            new BinaryTreeLevelOrderTraversal.TreeNode(2),
+            new BinaryTreeLevelOrderTraversal.TreeNode(3)
         );
-        postOrderTraversal.PostOrder(postOrderTree);    
+        var levels = levelOrderTraversal.LevelOrder(levelOrderTree);
+        foreach (var level in levels)
+        {
+            foreach (var value in level)
+            {
+                Console.WriteLine(value);
+            }
+        }
     }
 }
