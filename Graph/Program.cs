@@ -6,5 +6,8 @@
     "00011".ToCharArray()
 };
 
-var numberOfIslands = new NumberOfIslandsRecursion();
-Console.WriteLine(numberOfIslands.NumIslands(grid));
+// var numberOfIslands = new NumberOfIslandsRecursion();
+// Console.WriteLine(numberOfIslands.NumIslands(grid));
+
+var numberOfIslandsBFS = new NumberOfIslandsBFSDirectionArray();
+Console.WriteLine(numberOfIslandsBFS.NumIslands(grid));
