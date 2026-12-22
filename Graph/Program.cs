@@ -11,3 +11,6 @@
 
 var numberOfIslandsBFS = new NumberOfIslandsBFSDirectionArray();
 Console.WriteLine(numberOfIslandsBFS.NumIslands(grid));
+
+var numberOfIslandsBFSQueue = new NumberOFIslandsBFSQueue();
+Console.WriteLine(numberOfIslandsBFSQueue.NumIslands(grid));

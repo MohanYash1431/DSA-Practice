@@ -19,6 +19,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trees", "Trees\Trees.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Graph", "Graph\Graph.csproj", "{9EF095EF-A47B-4B39-81EF-9CC9BFFFA038}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Backtracking", "Backtracking\Backtracking.csproj", "{59C26DDA-DDA5-45C6-BB16-05A57A1558F1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -56,6 +58,10 @@ Global
 		{9EF095EF-A47B-4B39-81EF-9CC9BFFFA038}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9EF095EF-A47B-4B39-81EF-9CC9BFFFA038}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9EF095EF-A47B-4B39-81EF-9CC9BFFFA038}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59C26DDA-DDA5-45C6-BB16-05A57A1558F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59C26DDA-DDA5-45C6-BB16-05A57A1558F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59C26DDA-DDA5-45C6-BB16-05A57A1558F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59C26DDA-DDA5-45C6-BB16-05A57A1558F1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{A67898C2-9410-4EE6-8021-6F3B5F9F0CCF} = {F8292A8A-B8BF-484F-BF57-164B3A8153E1}
