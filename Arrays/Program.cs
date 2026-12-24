@@ -115,8 +115,14 @@
 // List<int> candyResult = scs.MaxCandies(prices, k);
 // Console.WriteLine($"[{string.Join(", ", candyResult)}]");
 
-MaxSumSubArrayOfSizeKBruteForce ms = new MaxSumSubArrayOfSizeKBruteForce(); 
-int[] nums10 = { 1, 2, 3, 4, 5 };
-int k2 = 3;
-int maxSumSubArray = ms.MaxSumSubArray(nums10, k2);
-Console.WriteLine(maxSumSubArray);
+// MaxSumSubArrayOfSizeKBruteForce ms = new MaxSumSubArrayOfSizeKBruteForce(); 
+// int[] nums10 = { 1, 2, 3, 4, 5 };
+// int k2 = 3;
+// int maxSumSubArray = ms.MaxSumSubArray(nums10, k2);
+// Console.WriteLine(maxSumSubArray);
+
+KidsWithGreatestNumberOfCandies kw = new KidsWithGreatestNumberOfCandies();
+int[] candies = { 2, 3, 5, 1, 3 };
+int extraCandies = 3;
+IList<bool> result = kw.KidsWithCandies(candies, extraCandies);
+Console.WriteLine($"[{string.Join(", ", result)}]"); 

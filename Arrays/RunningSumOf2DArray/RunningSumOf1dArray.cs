@@ -1,4 +1,4 @@
-public class RunningSumOf2dArray {
+public class RunningSumOf1dArray {
     public int[] RunningSum(int[] nums) {
 
         if(nums == null || nums.Length ==0)
